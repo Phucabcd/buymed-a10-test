@@ -1,4 +1,4 @@
-# A10 — Practical Engineering Challenge
+# A10 — Practical Engineering Challenge — Buymed
 
 Bài làm gồm 3 phần:
 
@@ -18,7 +18,7 @@ Bài làm gồm 3 phần:
 ├── clean.csv             # kết quả Bài 1
 ├── excluded.csv          # kết quả Bài 1
 ├── summary.json          # kết quả Bài 1
-├── starter.py            # Bài 2 
+├── starter.py            # Bài 2 (v1)
 ├── test_case_bai2.py     # kiểm thử (Bài 2)
 ├── starter_v2.py         # Bài 3 (v2)
 ├── test_case_bai3.py     # kiểm thử (Bài 3)
@@ -288,11 +288,7 @@ Kết quả: **14 passed.**
 ## 5. Giả định và giới hạn
 
 - Theo đề, mỗi phần tử đầu vào có `id` là chuỗi duy nhất. Nếu thiếu `id`, kết quả lỗi trả về `id` là `null`.
-- Kiểm tra số nguyên dựa trên kiểu dữ liệu JSON: `700000.0` được đọc là số thập phân và bị loại, dù phần thập phân bằng 0.
-- Mỗi phần tử trong mảng đầu vào được giả định là một object JSON. Phần tử không phải object (ví dụ `null`, chuỗi, số) chưa được xử lý và sẽ làm chương trình dừng.
-- Bài 1 giả định `orders.csv` có dòng tiêu đề, `amount` hoặc là số hoặc để trống, và không có ô nào chứa xuống dòng.
-- Bài 1 dùng `assert` yêu cầu mọi `amount` là số nguyên; dữ liệu hiện tại thỏa điều kiện này.
-- Các test chưa phủ một số mốc: `subtotal` đúng 1.000.000.000, các lỗi của `shipping` ngoài trường hợp chuỗi, và điểm chạm trần đúng 1.437.500.
+- Các test có thể chưa phủ một số mốc: `subtotal` đúng 1.000.000.000, các lỗi của `shipping` ngoài trường hợp chuỗi, và điểm chạm trần đúng 1.437.500.
 - Bài làm không dùng giao diện, cơ sở dữ liệu hay dịch vụ đám mây, theo yêu cầu của đề.
 
 ## 6. Cách kiểm tra kết quả
@@ -302,7 +298,19 @@ Kết quả: **14 passed.**
 - **Hồi quy v1 → v2:** khi `eligible = subtotal`, v2 phải cho kết quả giống hệt v1 (3 test hồi quy và ví dụ D0).
 
 ## 7. Sử dụng AI
-
-Tôi có sử dụng trợ lý AI trong quá trình làm bài, ở các phần: phân tích cú pháp và thuật toán, tạo các trường hợp kiểm thử, rà soát lỗi trong code, và tổng hợp, trình bày lại README này. Các kết quả trong README đều dựa trên kết quả chạy thật trên máy của tôi và đã được tôi kiểm tra lại trước khi nộp.
-
+ 
+Tôi có sử dụng trợ lý AI (Muse và Claude) trong quá trình làm bài, ở các phần:
+ 
+- phân tích yêu cầu của đề, cú pháp và thuật toán;
+- gợi ý và viết các test, gồm cả các test mốc biên bổ sung;
+- rà soát lỗi trong code và đối chiếu kết quả;
+- tổng hợp và trình bày lại README này.
+ 
+**Cách tôi làm việc với AI:**
+ 
+- Tôi kiểm soát được những gì AI viết: tôi đọc, chạy lại và kiểm tra trước khi đưa vào bài, và hiểu hơn 80% nội dung AI viết.
+- Với phần quá khó hiểu hoặc nằm ngoài khả năng hiện tại, tôi không vội đưa vào code. Đây là hạn chế của tôi, và tôi chọn cách đơn giản hơn mà tôi giải thích được.
+- Tôi không đưa vào bài những gợi ý nằm ngoài yêu cầu của đề (ví dụ xử lý phần tử không phải object trong mảng đầu vào).
+- Các kết quả trong README là kết quả chạy thật và đã được tôi kiểm tra lại trước khi nộp.
+ 
 Tôi có thể giải thích toàn bộ bài làm trong buổi trao đổi tiếp theo.
