@@ -1,5 +1,4 @@
 # Starter deliberately incomplete; replace or use any language.
-from re import sub
 import json,sys
 
 #Hàm kiểm tra dữ liệu đầu vào có hợp lệ hay không
@@ -43,7 +42,7 @@ def solve(x):
         return {'id': x.get('id'), 'error': 'INVALID_INPUT'}
 
     #Giảm giá tự động 8% cho subtotal
-    automatic_discount = calculate_discount_8(eligible)   #Dùng eigible thay cho subtotal
+    automatic_discount = calculate_discount_8(eligible)   #Dùng eligible thay cho subtotal
 
     #Đơn hàng >= 1,200,000 sẽ được miễn phí vận chuyển
     if subtotal >= 1200000:

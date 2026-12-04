@@ -1,5 +1,4 @@
 # Starter deliberately incomplete; replace or use any language.
-from re import sub
 import json,sys
 
 #Hàm kiểm tra dữ liệu đầu vào có hợp lệ hay không
